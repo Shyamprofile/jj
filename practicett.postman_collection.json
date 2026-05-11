@@ -1,0 +1,48 @@
+{
+  "info": {
+    "_postman_id": "3ee39e8a-df46-48fa-b040-8480493ccabb",
+    "name": "practicett",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "43693413",
+    "_collection_link": "https://go.postman.co/collection/43693413-3ee39e8a-df46-48fa-b040-8480493ccabb?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"response  status\" , ()=>{\r",
+              " pm.response.to.have.status(200);\r",
+              "})\r",
+              "const repbody=JSON.parse(responseBody);\r",
+              "console.log(repbody);"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/students/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "students",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
